@@ -1,0 +1,17 @@
+{
+  "name": "axtr-upload",
+  "version": "1.0.0",
+  "scripts": {
+    "upload": "ts-node scripts/upload.ts",
+    "verify": "ts-node scripts/verify.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.30.0",
+    "@solana/web3.js": "^1.87.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  }
+}
