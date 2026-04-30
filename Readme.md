@@ -1,4 +1,4 @@
-# AXTR Scores — On-Chain Wallet Trust Score Store
+# AXTR Scores 
 
 Solana smart contract (Anchor/Rust) deployed on **devnet**. Stores wallet trust scores in a single PDA account. Authority-gated batch writes. Supports up to 10,000 entries with pay-as-you-go realloc.
 
